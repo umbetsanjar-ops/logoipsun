@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test HTML</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="images/Logo Color.svg" type="image/x-icon">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Mulish:ital,wght@0,200..1000;1,200..1000&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header class="header">
+        <div class="header__container">
+            <nav class="header__nav">
+                <img src="images/logo.svg" alt="">
+                <ul class="header__list">
+                    <li class="header__list-item">
+                        <a class="header__list-link active" href="/">Home</a>
+                    </li>
+                    <li class="header__list-item">
+                        <a class="header__list-link" href="/">Features</a>
+                    </li>
+                    <li class="header__list-item">
+                        <a class="header__list-link" href="/">Pricing</a>
+                    </li>
+                    <li class="header__list-item">
+                        <a class="header__list-link" href="/">Blog</a>
+                    </li>
+                </ul>
+              <a class="header__button" href="/">Get Started</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <section class="hero">
+            <div class="hero__container">
+                <div class="hero__content">
+                    <div class="hero__test">
+                        <h1 class="hero__titel">
+                            Grow your subscription buisness
+                        </h1>
+                        <p class="hero__desc">
+                            Outcome-centered products that reduce churn, optimize pricing, and grow your subscription business end-to-end.
+                        </p>
+                    </div>
+                    <div class="hero__buttons">
+                        <a class="hero__button" href="/">Get Started</a>
+                        <a class="hero__scroll" href="#companies">
+                            <img src="images/arrow-down.svg" alt="">
+                        </a>
+                    </div>
+                </div>
+                <img class="hero__image" src="images/hero-image.png" alt="">
+            </div>
+        </section>
+        <section class="companies" id="companies">
+            <div class="companies__container">
+                <ul class="companies__list">
+                    <li class="companies__company">
+                        <img class="companies__company-logo" src="icons/1.svg" alt="">
+                    </li>
+                    <li class="companies__company">
+                        <img class="companies__company-logo" src="icons/2.svg" alt="">
+                    </li>
+                    <li class="companies__company">
+                        <img class="companies__company-logo" src="icons/3.svg" alt="">
+                    </li>
+                    <li class="companies__company">
+                        <img class="companies__company-logo" src="icons/4.svg" alt="">
+                    </li>
+                    <li class="companies__company">
+                        <img class="companies__company-logo" src="icons/5.svg" alt="">
+                    </li>
+                </ul>
+            </div>
+        </section>
+        <section class="features">
+            <section class="features__container">
+                <div class="feature">
+                    <img class="feature__image" src="images/img2.jpg" alt="">
+                    <div class="feature__content">
+                        <h3 class="feature__titel">
+                            Subscription index
+                        </h3>
+                        <p class="feature__desc">
+                            A daily dataset to keep you up to date on subscription market trends and what's happening in your vertical.
+                        </p>
+                        <a class="feature__link" href="/">Learn more</a>
+                    </div>
+                </div>
+                <div class="feature">
+                    <img class="feature__image" src="images/img3.jpg" alt="">
+                    <div class="feature__content">
+                        <h3 class="feature__titel">
+                            In-depth metrics
+                        </h3>
+                        <p class="feature__desc">
+                            Accurate, real-time reporting at your fingertips. Getting data has never been easier.
+                        </p>
+                        <a class="feature__link" href="/">Learn more</a>
+                    </div>
+                </div>
+            </section>
+        </section>
+        <section class="mini-features">
+            <div class="mini-features__container">
+                <div class="mini-feature">
+                    <header class="mini-features__header">
+                        <img class="mini-feature__image" src="icons/icon001.svg" alt="">
+                        <h4 class="mini-feature__titel">Benchmarks</h4>
+                    </header>
+                    <p class="mini-feature__desc">See how you stack up against comparable companies in similar stages.</p>
+                </div>
+                <div class="mini-feature">
+                    <header class="mini-features__header">
+                        <img class="mini-feature__image" src="icons/icon002.svg" alt="">
+                        <h4 class="mini-feature__titel">Pricing Audit</h4>
+                    </header>
+                    <p class="mini-feature__desc">Benchmark the health of your monetization and pricing strategy.</p>
+                </div>
+                <div class="mini-feature">
+                    <header class="mini-features__header">
+                        <img class="mini-feature__image" src="icons/icon003.svg" alt="">
+                        <h4 class="mini-feature__titel">Retention Audit</h4>
+                    </header>
+                    <p class="mini-feature__desc">Audit where revenue leakage exists and where you can increase retention.</p>
+                </div>
+            </div>
+        </section>
+        <section class="subscription">
+            <div class="subscription__container">
+                <header class="subscription__header">
+                    <h2 class="subscription__titel">Get the right plan for future product.</h2>
+                    <div class="subscription__tabs">
+                        <button class="subscription__tab active">Yearly</button>
+                        <button class="subscription__tab">Monthly</button>
+                    </div>
+                </header>
+                <div class="subscription__plans">
+                    <div class="subscription__plan">
+                        <p class="subscription__plan-titel">Starter</p>
+                        <h2 class="subscription__plan-price">Free</h2>
+                        <p class="subscription__plans-features">1 Website<br>5 GB Hosting<br>Limited Support</p>
+                        <a href="/" class="subscription__plan-button">Get Started</a>
+                    </div>
+                    <div class="subscription__plan active">
+                        <p class="subscription__plan-titel">Premium</p>
+                        <h2 class="subscription__plan-price">$29<span>/month</span></h2>
+                        <p class="subscription__plans-features">10 Website<br>15 GB Hosting<br>Premium Support</p>
+                        <a href="/" class="subscription__plan-button">Get Started</a>
+                    </div>
+                    <div class="subscription__plan">
+                        <p class="subscription__plan-titel">Enterprise</p>
+                        <h2 class="subscription__plan-price">$49<span>/month</span></h2>
+                        <p class="subscription__plans-features">Unlimited Website<br>50 GB Hosting<br>Premium Support</p>
+                        <a href="/" class="subscription__plan-button">Get Started</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+</body>
+</html>
